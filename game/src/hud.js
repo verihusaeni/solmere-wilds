@@ -145,10 +145,10 @@ export function drawHud(g, state, view) {
   drawMinimap(g, state, view.w - 128, 128, 104);
 
   // Bottom-left: controls reminder; bottom-right: speed and ride state.
-  panel(g, 18, view.h - 66, 470, 50, 0.55);
+  panel(g, 18, view.h - 66, 566, 50, 0.55);
   g.fillStyle = 'rgba(255,255,255,0.92)';
   g.font = '700 14.5px system-ui, sans-serif'; g.textAlign = 'left';
-  g.fillText('WASD move · Shift sprint · E ride / talk · Space or click sword · M map · P pause', 34, view.h - 35);
+  g.fillText('WASD move · Shift sprint · E ride / talk · Space or click sword · M map · N sound · P pause', 34, view.h - 35);
 
   if (p.vehicle || p.speed > 8) {
     panel(g, view.w - 238, view.h - 86, 220, 70, 0.62);

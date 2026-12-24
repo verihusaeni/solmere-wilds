@@ -8,7 +8,7 @@ export function createInput(canvas) {
 
   const GAME_KEYS = new Set([
     'KeyW', 'KeyA', 'KeyS', 'KeyD', 'ArrowUp', 'ArrowDown', 'ArrowLeft', 'ArrowRight',
-    'Space', 'ShiftLeft', 'ShiftRight', 'KeyE', 'KeyM', 'KeyP', 'Enter', 'Escape',
+    'Space', 'ShiftLeft', 'ShiftRight', 'KeyE', 'KeyM', 'KeyN', 'KeyP', 'Enter', 'Escape',
   ]);
 
   addEventListener('keydown', (event) => {

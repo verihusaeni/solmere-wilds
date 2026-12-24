@@ -457,6 +457,9 @@ function frame(now) {
   } else if (state.mode === 'playing' && !state.paused) {
     state.elapsed += dt;
     if (input.wasPressed('KeyM')) state.mapOpen = !state.mapOpen;
+    if (input.wasPressed('KeyN')) {
+      announce('SOUND', audio.toggleMute() ? 'Sound off — press N to unmute' : 'Sound on');
+    }
     if (state.mapOpen && input.pointer.clicked) state.mapOpen = false;
     if (!state.mapOpen) {
       updatePlayer(dt);
